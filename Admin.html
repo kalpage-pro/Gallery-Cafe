@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="admin.css">
+    <title>Admin - Add New Item</title>
+</head>
+<body>
+    <header>
+        <h1>Admin - Add New Item</h1>
+    </header>
+    
+    <div class="breakfast">
+        <h2>Add New Breakfast Item</h2>
+        <form id="add-item-form" action="add_item.php" method="POST">
+            <label for="item-name">Item Name:</label>
+            <input type="text" id="item-name" name="item-name" required>
+            
+            <label for="item-price">Price:</label>
+            <input type="text" id="item-price" name="item-price" required>
+            
+            <label for="item-description">Description:</label>
+            <textarea id="item-description" name="item-description" required></textarea>
+            
+            <label for="item-image">Image URL:</label>
+            <input type="text" id="item-image" name="item-image" required>
+            
+            <button type="submit">Add Item</button>
+
+            <button class="edit" type="submit">Edit</button>
+        </form>
+    </div>
+
+    <div class="Dinner">
+        <h2>Add New Breakfast Item</h2>
+        <form id="add-item-form" action="add_item.php" method="POST">
+            <label for="item-name">Item Name:</label>
+            <input type="text" id="item-name" name="item-name" required>
+            
+            <label for="item-price">Price:</label>
+            <input type="text" id="item-price" name="item-price" required>
+            
+            <label for="item-description">Description:</label>
+            <textarea id="item-description" name="item-description" required></textarea>
+            
+            <label for="item-image">Image URL:</label>
+            <input type="text" id="item-image" name="item-image" required>
+            
+            <button type="submit">Add Item</button>
+
+            <button class="edit" type="submit">Edit</button>
+        </form>
+    </div>
+</body>
+</html>

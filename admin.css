@@ -1,0 +1,210 @@
+body{
+    background-color: rgb(23, 0, 87);
+}
+header {
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: larger;
+    background: linear-gradient(to right,#000000,#170057);
+    color: beige;
+}
+
+.breakfast {
+    width: 60%;
+    margin: 0 auto;
+    color: beige;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 10px;
+}
+
+input, textarea {
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px;
+    background-color: rgb(23, 0, 87);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(23, 0, 87);
+}
+
+.dinner {
+    width: 60%;
+    margin: 0 auto;
+    color: beige;
+}
+.dinner form {
+    display: flex;
+    flex-direction: column;
+}
+
+.dinner label {
+    margin-top: 10px;
+}
+
+.lucnh {
+    width: 60%;
+    margin: 0 auto;
+}
+.edit button{
+    width: 50px;
+}
+img{
+    width: 50px;
+    height: 50px;
+}
+/* Add this to your existing CSS file */
+.item img{
+    width: 50px;
+    height: 50px;
+}
+.existing-items{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    color: beige;
+}
+.beverages{
+    width: 100%;
+    align-items: center;
+    color: beige;
+}
+.wine{
+    width: 60%;
+    margin: 0 auto;
+}
+.item-category{
+    color: beige;
+}
+/* styles.css */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.breakfast {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+    text-align: center;
+    color: #333;
+}
+
+.logout button{
+    display: block;
+    margin: 0 auto 20px;
+    padding: 10px 20px;
+    background-color: #e74c3c;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.logout:hover {
+    background-color: #c0392b;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    color: #000000;
+}
+
+table, th, td {
+    border: 1px solid #050046;
+    color: #000000;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    color: #000000;
+}
+
+th {
+    border: 1px solid #050046;
+    color: #000000;
+}
+
+tr:nth-child(even) {
+    border: 1px solid #050046;
+}
+
+tr:hover {
+    border: 1px solid #050046;
+}
+
+form {
+    width: 80%;
+    margin: 20px auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+form label {
+    width: 100%;
+    margin: 10px 0 5px;
+    color: #333;
+}
+
+form input[type="text"], form input[type="email"], form input[type="tel"], form input[type="date"], form input[type="time"], form select {
+    width: 48%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+form input[type="hidden"] {
+    display: none;
+}
+
+form button {
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(23, 0, 87);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+form button:hover {
+    background-color: rgb(23, 0, 87);
+}
+
+.item-category button{
+    background-color: rgb(23, 0, 87);
+}
+
+/**/
+
